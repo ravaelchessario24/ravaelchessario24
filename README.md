@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tommy-card-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tommy-card-light.svg" />
-  <img alt="Ravael asked me to introduce him, so... Hi, i'm Ravael a CleanFlow Founder" src="./assets/tommy-card-light.svg" width="100%" />
-</picture>
+<img src="./assets/tommy-card-dark.svg#gh-dark-mode-only" alt="Ravael asked me to introduce him, so... Hi, i'm Ravael a CleanFlow Founder" width="100%" /><img src="./assets/tommy-card-light.svg#gh-light-mode-only" alt="Ravael asked me to introduce him, so... Hi, i'm Ravael a CleanFlow Founder" width="100%" />
 
 <br />
 
